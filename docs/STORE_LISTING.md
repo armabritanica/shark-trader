@@ -26,7 +26,7 @@ DADOS
 PRIVACIDADE E SEGURANÇA
 • Somente leitura: nunca aceita, envia ou recusa trades.
 • Não lê cookies, senhas ou tokens. Não tem servidores, analytics nem anúncios.
-• Política de privacidade: https://SEU-USUARIO.github.io/shark-trader/privacy.html
+• Política de privacidade: https://armabritanica.github.io/shark-trader/privacy.html
 
 LIMITAÇÕES
 • Notificações exigem o navegador aberto e você logado no Roblox.
@@ -51,7 +51,7 @@ DATA
 PRIVACY & SAFETY
 • Read-only: it never accepts, sends or declines trades.
 • Never reads cookies, passwords or tokens. No servers, analytics or ads.
-• Privacy policy: https://SEU-USUARIO.github.io/shark-trader/privacy.html
+• Privacy policy: https://armabritanica.github.io/shark-trader/privacy.html
 
 LIMITATIONS
 • Notifications require the browser to be open and you to be signed in to Roblox.

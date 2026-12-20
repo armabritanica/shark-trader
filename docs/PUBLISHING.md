@@ -1,9 +1,8 @@
-# Guia de publicação
+﻿# Guia de publicação
 
 O Shark Trader **não precisa de backend**: toda a lógica roda no navegador, consultando direto as fontes permitidas. Assim não há servidor para manter, não há custo de hospedagem e nenhum dado do usuário sai do navegador.
 
 ## 0. Antes de publicar (checklist)
-- [ ] Trocar `SEU-USUARIO` pelo seu usuário do GitHub neste guia e em `docs/STORE_LISTING.md`.
 - [ ] (Recomendado) Escrever para a Rolimon's pedindo autorização para usar a API de values. Se não houver resposta ou eles recusarem, deixe o padrão em `valueProvider: 'none'` (`src/shared/settings.ts`).
 - [ ] Testar com a sua conta: abrir `roblox.com/trades`, abrir a Visão Shark, testar notificação.
 - [ ] Rodar `npm run release`, que faz typecheck, testes, build de produção e ZIP.
@@ -35,7 +34,7 @@ Resultado: `release/shark-trader-v1.0.0.zip`, com o `manifest.json` na raiz do Z
    git branch -M main
    ```
    ```powershell
-   git remote add origin https://github.com/SEU-USUARIO/shark-trader.git
+   git remote add origin https://github.com/armabritanica/shark-trader.git
    ```
    ```powershell
    git push -u origin main
@@ -46,7 +45,7 @@ Resultado: `release/shark-trader-v1.0.0.zip`, com o `manifest.json` na raiz do Z
 1. No repositório: **Settings → Pages**.
 2. *Source*: **Deploy from a branch** → Branch `main`, pasta **`/docs`** → **Save**.
 3. Depois de 1 a 2 minutos, a política fica em:
-   `https://SEU-USUARIO.github.io/shark-trader/privacy.html`
+   `https://armabritanica.github.io/shark-trader/privacy.html`
 4. Abra o link para conferir. Esse é o endereço que vai na loja.
 
 ## 4. Conta de desenvolvedor da Chrome Web Store
