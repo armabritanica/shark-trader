@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shark Trader – Política de Privacidade / Privacy Policy</title>
+  <style>
+    body { font: 16px/1.6 "Segoe UI", system-ui, sans-serif; background: #0a1426; color: #e8f1ff; margin: 0; }
+    main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+    h1, h2 { color: #5cc8ff; }
+    a { color: #5cc8ff; }
+    code { background: #12244a; padding: 1px 6px; border-radius: 6px; }
+    hr { border: 0; border-top: 1px solid #22406f; margin: 40px 0; }
+    li { margin: 4px 0; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Política de Privacidade – Shark Trader</h1>
+  <p><em>Última atualização: 19 de dezembro de 2026</em></p>
+
+  <p>O Shark Trader é uma extensão de navegador independente que ajuda você a analisar as suas próprias trades do Roblox. Não tem afiliação com a Roblox Corporation nem com a Rolimon's.</p>
+
+  <h2>Resumo</h2>
+  <ul>
+    <li>Não temos servidores. Nenhum dado seu é enviado ao desenvolvedor.</li>
+    <li>Não lemos, copiamos nem guardamos cookies, senhas ou tokens de sessão.</li>
+    <li>Não vendemos nem compartilhamos dados. Não usamos analytics nem anúncios.</li>
+    <li>A extensão só lê dados. Ela não aceita, envia, recusa nem altera trades.</li>
+  </ul>
+
+  <h2>Quais dados são acessados e por quê</h2>
+  <ul>
+    <li><strong>Suas trades do Roblox</strong> (listas e detalhes), pelo endereço <code>trades.roblox.com</code>, para calcular RAP, value e ganho/perda e para avisar sobre trades novas. O seu navegador envia a sessão do Roblox junto com essas requisições, como faria ao abrir o site. A extensão não tem acesso ao conteúdo dessa sessão.</li>
+    <li><strong>Seu usuário conectado</strong> (ID, nome e nome de exibição), por <code>users.roblox.com</code>. Serve para saber qual lado da trade é seu.</li>
+    <li><strong>Imagens de itens e avatares</strong>, por <code>thumbnails.roblox.com</code> e <code>*.rbxcdn.com</code>.</li>
+    <li><strong>Base pública de values</strong> da Rolimon's (<code>api.rolimons.com</code>), baixada inteira. Essa requisição não leva nenhum dado seu, nem cookies. Você pode desligar essa fonte nas configurações.</li>
+  </ul>
+
+  <h2>O que fica guardado no seu navegador</h2>
+  <ul>
+    <li>Suas configurações, em <code>chrome.storage.sync</code>. Se você ativou a sincronização do navegador, elas são sincronizadas pela sua conta Google ou Microsoft.</li>
+    <li>Em <code>chrome.storage.local</code>: os IDs das trades já vistas (para não repetir notificações), um status simples (última verificação, usuário conectado) e o cache da base de values.</li>
+    <li>Caches temporários em memória (detalhes de trades e imagens), apagados quando o navegador encerra o processo da extensão.</li>
+  </ul>
+  <p>Para apagar tudo, remova a extensão em <code>chrome://extensions</code>.</p>
+
+  <h2>Permissões</h2>
+  <ul>
+    <li><code>storage</code>: salvar configurações e caches.</li>
+    <li><code>alarms</code>: verificar trades novas periodicamente.</li>
+    <li><code>notifications</code>: mostrar avisos de trades.</li>
+    <li><code>offscreen</code>: tocar o som opcional de notificação.</li>
+    <li><code>tts</code>: narração por voz opcional.</li>
+    <li>Acesso aos domínios listados acima, e só a eles. O script de página roda somente em <code>www.roblox.com/trades</code>.</li>
+  </ul>
+
+  <h2>Código remoto</h2>
+  <p>Todo o código vem dentro do pacote da extensão. Nenhum script é baixado ou executado a partir da internet.</p>
+
+  <h2>Crianças</h2>
+  <p>A extensão não coleta dados pessoais de ninguém. O uso do Roblox segue os Termos e as regras de idade do próprio Roblox.</p>
+
+  <h2>Contato</h2>
+  <p>Dúvidas: abra uma issue no repositório do projeto no GitHub.</p>
+
+  <hr />
+
+  <h1>Privacy Policy – Shark Trader</h1>
+  <p><em>Last updated: December 19, 2026</em></p>
+  <p>Shark Trader is an independent browser extension that helps you analyze your own Roblox trades. It is not affiliated with Roblox Corporation or Rolimon's.</p>
+  <ul>
+    <li>We have no servers. None of your data is sent to the developer.</li>
+    <li>We never read, copy or store cookies, passwords or session tokens.</li>
+    <li>We never sell or share data. No analytics, no ads.</li>
+    <li>The extension is read-only. It never accepts, sends, declines or modifies trades.</li>
+  </ul>
+  <p><strong>Data accessed:</strong> your trades and your signed-in user (ID and names) from Roblox, used to compute RAP, values, gains and losses and to notify you about new trades. Your browser attaches your existing Roblox session to these requests; the extension cannot read it. Item and avatar images come from Roblox's CDN. The public Rolimon's value database is downloaded as a whole, with no personal data and no cookies; you can turn this source off.</p>
+  <p><strong>Stored locally:</strong> your settings (synced through your browser account if sync is on), the IDs of trades already seen (to avoid duplicate notifications), a basic status and the values cache. To delete everything, remove the extension.</p>
+  <p><strong>Remote code:</strong> none. All code ships inside the extension package.</p>
+</main>
+</body>
+</html>

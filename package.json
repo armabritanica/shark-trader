@@ -1,0 +1,27 @@
+{
+  "name": "shark-trader",
+  "version": "1.0.0",
+  "description": "Shark Trader – extensão de navegador para analisar trades do Roblox (RAP, values, notificações).",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:prod": "node scripts/build.mjs --prod",
+    "watch": "node scripts/build.mjs --watch",
+    "icons": "node scripts/icons.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "zip": "node scripts/zip.mjs",
+    "release": "npm run typecheck && npm test && npm run build:prod && npm run zip"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/chrome": "^0.3.10",
+    "esbuild": "^0.28.2",
+    "fflate": "^0.8.4",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

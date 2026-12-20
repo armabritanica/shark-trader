@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <title>Shark Trader</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="hdr">
+    <img class="logo" src="icons/icon48.png" alt="" width="44" height="44" />
+    <div class="hdr-text">
+      <h1 data-i18n="appName">Shark Trader</h1>
+      <p class="sub" data-i18n="subtitle">Painel de controle</p>
+    </div>
+    <div class="seg seg-sm" data-key="language">
+      <button type="button" data-value="pt-BR">PT</button>
+      <button type="button" data-value="en">EN</button>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button type="button" class="tab active" data-tab="notif">🔔 <span data-i18n="tabNotifications"></span></button>
+    <button type="button" class="tab" data-tab="page">📈 <span data-i18n="tabTradePage"></span></button>
+    <button type="button" class="tab" data-tab="data">🗄️ <span data-i18n="tabData"></span></button>
+    <button type="button" class="tab" data-tab="about">ℹ️ <span data-i18n="tabAbout"></span></button>
+  </nav>
+
+  <main>
+    <!-- NOTIFICAÇÕES -->
+    <section class="panel active" data-panel="notif">
+      <div class="card card-hero">
+        <div>
+          <div class="hero-title" data-i18n="notifTitle"></div>
+          <div class="hero-desc" data-i18n="notifDesc"></div>
+        </div>
+        <input type="checkbox" class="switch" data-key="notifications.enabled" />
+      </div>
+
+      <div class="card" data-requires="notifications.enabled">
+        <div class="card-title" data-i18n="warnWhen"></div>
+        <label class="row"><span>📥 <span data-i18n="notifInbound"></span></span><input type="checkbox" class="switch" data-key="notifications.inbound" /></label>
+        <label class="row"><span>📤 <span data-i18n="notifOutbound"></span></span><input type="checkbox" class="switch" data-key="notifications.outbound" /></label>
+        <label class="row"><span>✅ <span data-i18n="notifCompleted"></span></span><input type="checkbox" class="switch" data-key="notifications.completed" /></label>
+        <div class="row">
+          <span>⏱️ <span data-i18n="pollEvery"></span></span>
+          <div class="seg" data-key="pollMinutes" data-type="number">
+            <button type="button" data-value="1">1</button>
+            <button type="button" data-value="2">2</button>
+            <button type="button" data-value="5">5</button>
+            <button type="button" data-value="10">10</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-requires="notifications.enabled">
+        <div class="card-title" data-i18n="onNotification"></div>
+        <div class="row">
+          <span><span data-i18n="show"></span> <span class="help" data-i18n-title="showHelp">?</span></span>
+          <div class="seg" data-key="notifications.display">
+            <button type="button" data-value="value" data-i18n="optValue"></button>
+            <button type="button" data-value="rap" data-i18n="optRap"></button>
+            <button type="button" data-value="both" data-i18n="optBoth"></button>
+          </div>
+        </div>
+        <label class="row"><span>🙂 <span data-i18n="avatar"></span></span><input type="checkbox" class="switch" data-key="notifications.showAvatar" /></label>
+        <div class="row sub-row" data-requires="notifications.showAvatar">
+          <span></span>
+          <div class="seg" data-key="notifications.avatarShape">
+            <button type="button" data-value="round">● <span data-i18n="avatarRound"></span></button>
+            <button type="button" data-value="square">■ <span data-i18n="avatarSquare"></span></button>
+          </div>
+        </div>
+        <label class="row"><span>🔊 <span data-i18n="sound"></span></span><input type="checkbox" class="switch" data-key="notifications.sound" /></label>
+        <label class="row"><span>🗣️ <span data-i18n="voice"></span> <span class="help" data-i18n-title="voiceHelp">?</span></span><input type="checkbox" class="switch" data-key="notifications.voice" /></label>
+        <label class="row"><span>🧊 <span data-i18n="minimal"></span> <span class="help" data-i18n-title="minimalHelp">?</span></span><input type="checkbox" class="switch" data-key="notifications.minimal" /></label>
+        <button type="button" class="btn btn-wide" data-action="test-notif" data-i18n="testNotification"></button>
+      </div>
+    </section>
+
+    <!-- PÁGINA DE TRADES -->
+    <section class="panel" data-panel="page">
+      <div class="card">
+        <div class="card-title" data-i18n="onTradePage"></div>
+        <label class="row"><span>🟩 <span data-i18n="showValues"></span></span><input type="checkbox" class="switch" data-key="tradePage.showValues" /></label>
+        <label class="row"><span>％ <span data-i18n="showPercent"></span></span><input type="checkbox" class="switch" data-key="tradePage.showPercent" /></label>
+        <label class="row"><span>🏷️ <span data-i18n="showTags"></span></span><input type="checkbox" class="switch" data-key="tradePage.showTags" /></label>
+        <label class="row"><span>📊 <span data-i18n="showIndicators"></span></span><input type="checkbox" class="switch" data-key="tradePage.showIndicators" /></label>
+        <div class="row">
+          <span data-i18n="compareBy"></span>
+          <div class="seg" data-key="tradePage.compareBy">
+            <button type="button" data-value="value">Value</button>
+            <button type="button" data-value="rap">RAP</button>
+          </div>
+        </div>
+        <label class="row"><span>🦈 <span data-i18n="autoOpen"></span> <span class="help" data-i18n-title="autoOpenHelp">?</span></span><input type="checkbox" class="switch" data-key="tradePage.autoOpen" /></label>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn btn-primary" data-action="open-roblox" data-i18n="openRobloxTrades"></button>
+        <button type="button" class="btn" data-action="open-ext" data-i18n="openExtTrades"></button>
+        <button type="button" class="btn" data-action="open-demo" data-i18n="openDemo"></button>
+      </div>
+    </section>
+
+    <!-- DADOS -->
+    <section class="panel" data-panel="data">
+      <div class="card">
+        <div class="card-title" data-i18n="account"></div>
+        <div class="status" id="status-account"></div>
+        <div class="status dim" id="status-poll"></div>
+      </div>
+      <div class="card">
+        <div class="card-title" data-i18n="dataSources"></div>
+        <div class="row">
+          <span data-i18n="valueProvider"></span>
+          <div class="seg" data-key="valueProvider">
+            <button type="button" data-value="rolimons">Rolimon's</button>
+            <button type="button" data-value="none" data-i18n="providerNone"></button>
+          </div>
+        </div>
+        <p class="note" id="provider-note"></p>
+        <div class="status dim" id="status-values"></div>
+        <button type="button" class="btn btn-wide" data-action="refresh-values" data-i18n="refreshValues"></button>
+      </div>
+      <div class="card">
+        <label class="row"><span>🧪 <span data-i18n="demoMode"></span> <span class="help" data-i18n-title="demoModeHelp">?</span></span><input type="checkbox" class="switch" data-key="demoMode" /></label>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="panel" data-panel="about">
+      <div class="card">
+        <p class="note" data-i18n="aboutText"></p>
+        <div class="card-title" data-i18n="limitsTitle"></div>
+        <p class="note" data-i18n="limitsText"></p>
+        <button type="button" class="btn btn-wide" data-action="privacy" data-i18n="privacy"></button>
+        <p class="version" id="version"></p>
+      </div>
+    </section>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
